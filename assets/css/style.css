@@ -213,6 +213,8 @@ p {
   font-size: 0.9rem;
   font-weight: bold;
   font-family: 'Open Sans';
+  margin-top: 0px;
+  margin-bottom: 15px;
 }
 
 ol, ul {
@@ -284,3 +286,4 @@ button {
     max-width: min(var(--width), calc(100vw - 480px));
   }
 }
+
