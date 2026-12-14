@@ -226,24 +226,43 @@ li {
   margin: 0;
 }
 
+
+/* Dropdown box */
 details {
   border: 1px solid;
-  border-radius: 4px;
+  border-radius: 1px;
   padding-left: 0.5em;
   padding-right: 0.5em;
   margin-top: 4px;
-  margin-bottom:4px;
-}
-details:hover{
-  background-color: var(--hover-bg);
+  margin-bottom: 4px;
 }
 
 summary {
-  font-weight: bold
-}
-summary:hover {
+  list-style: none;
   cursor: pointer;
+  padding: 4px 0;            /* a bit of height so it's easier to click */
 }
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::before {
+  content: "˅ ";
+  display: inline-block;
+  margin-right: 0.4em;
+  transition: transform 0.1s;
+}
+
+details[open] > summary::before {
+  transform: rotate(180deg);
+}
+
+summary:hover {
+  background-color: var(--hover-bg);
+}
+
+
 
 hr {
   width: min(400px, 100%);
