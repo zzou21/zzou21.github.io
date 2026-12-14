@@ -21,6 +21,7 @@ class SiteNav extends HTMLElement {
         children: [
           { href: "/pages/personals/photography.html", label: "Photography" },
           { href: "/pages/personals/semiSeriousProjects.html", label: "Semi-Serious Projects" },
+          { href: "/pages/personals/squirrelPhotos.html", label: "Squirrels" },
         ],
       },
     ];
