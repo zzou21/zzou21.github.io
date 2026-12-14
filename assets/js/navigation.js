@@ -17,7 +17,7 @@ class SiteNav extends HTMLElement {
       { href: "/pages/digitalHumanities.html", label: "Digital Humanities Research" },
       { href: "/pages/cv.html", label: "CV" },
       {
-        label: "Others/About Me (but personally)",
+        label: "Personal",
         children: [
           { href: "/pages/personals/photography.html", label: "Photography" },
           { href: "/pages/personals/semiSeriousProjects.html", label: "Semi-Serious Projects" },
